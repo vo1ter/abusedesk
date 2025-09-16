@@ -1,2 +1,1 @@
-# abusedesk
-Manage abuse cases (reports) with your team using react-based web-interface 
+# [AbuseDesk](https://abusedesk.cc/logo_full.svg) - reports managment made easy
